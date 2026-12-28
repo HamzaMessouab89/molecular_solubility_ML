@@ -1,0 +1,32 @@
+Python
+
+pycache/
+*.py[cod]
+
+Virtual environment
+
+.venv/
+venv/
+
+Jupyter
+
+.ipynb_checkpoints/
+
+VS Code
+
+.vscode/
+
+Temporary files
+
+*.log
+.DS_Store
+
+Trained models
+
+*.pkl
+*.joblib
+
+Generated datasets
+
+data/*.csv
+!data/delaney-processed.csv

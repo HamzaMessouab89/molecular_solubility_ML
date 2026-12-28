@@ -1,0 +1,7 @@
+Numpy
+pandas
+matplotlib
+seaborn
+scikit-learn 
+rdkit
+joblib
